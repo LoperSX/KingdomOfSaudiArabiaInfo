@@ -1,0 +1,108 @@
+.ground {
+    background-color: rgb(133, 235, 8);
+    width: calc(100% + 20px); /* +20px عشان يغطي الـ padding 10px على الجانبين */
+    margin-left: -10px;        /* يسحب الخلفية عشان تبدأ من الحافة اليسرى */
+}
+
+body {
+    margin: 0;
+    padding: 0 10px;
+    /* مسافة من حواف الشاشة */
+    box-sizing: border-box;
+    /* كل العناصر تحسب عرضها مع البادينغ */
+    font-family: 'Noto Sans Arabic', sans-serif;
+}
+
+h1,
+h2,
+h3 {
+    word-wrap: break-word;
+    /* يكسر الكلمات الطويلة بدل الخروج */
+    overflow-wrap: break-word;
+}
+
+h1 {
+    font-family: "Noto Sans Arabic", sans-serif;
+    font-weight: 900;
+
+}
+
+
+h2 {
+    font-family: "Noto Sans Arabic", sans-serif;
+    font-weight: 600;
+
+    direction: rtl;
+    padding: 0px 15px 0px 0px;
+    margin: 0;
+}
+
+h3 {
+    font-family: "Noto Sans Arabic", sans-serif;
+    font-weight: 600;
+
+    direction: rtl;
+    padding: 0px 15px 0px 0px;
+    margin: 0;
+}
+
+div {
+    text-align: right;
+}
+
+.Text1 {
+    border-right: solid rgb(136, 255, 0);
+    padding: 15px;
+}
+
+.Selected1 {
+    background: rgb(136, 255, 0);
+
+}
+
+span {
+    padding: 5px;
+}
+
+.PointColor {
+    color: rgb(118, 218, 3);
+}
+
+.SmallClass {
+    color: rgb(116, 209, 11);
+    font-weight: 800;
+    position: relative;
+    top: -5px;
+}
+
+a {
+    color: rgb(116, 209, 11);
+}
+
+a:visited {
+    color: rgb(93, 172, 3);
+}
+
+.PointColor2 {
+    color: rgb(0, 0, 0);
+    border-bottom: solid rgb(118, 216, 6);
+
+}
+
+.SmallInfo {
+    font-size: 14px;
+}
+
+
+#SaudiArabiaMap {
+    max-width: 60%;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    padding-right: 60px;
+}
+
+.PointColor3 {
+    color: rgb(47, 83, 5);
+    text-align: center;
+}
