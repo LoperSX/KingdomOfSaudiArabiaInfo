@@ -19,6 +19,7 @@ h3 {
     word-wrap: break-word;
     /* يكسر الكلمات الطويلة بدل الخروج */
     overflow-wrap: break-word;
+    color: rgb(39, 71, 2);
 }
 
 h1 {
@@ -53,6 +54,7 @@ div {
 .Text1 {
     border-right: solid rgb(136, 255, 0);
     padding: 15px;
+    
 }
 
 .Selected1 {
@@ -86,7 +88,7 @@ a:visited {
 .PointColor2 {
     color: rgb(0, 0, 0);
     border-bottom: solid rgb(118, 216, 6);
-
+    color: rgb(39, 71, 2);
 }
 
 .SmallInfo {
